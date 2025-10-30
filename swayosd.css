@@ -1,5 +1,6 @@
-@define-color background-color #101428;
-@define-color border-color #1E90FF;
-@define-color label #f2f4f8;
-@define-color image #63B3FF;
-@define-color progress #63B3FF;
+/* Jack Sparrow Theme - Pirate ship colors */
+@define-color background-color #0D1117;
+@define-color border-color #FF6B35;
+@define-color label #F4E8D8;
+@define-color image #FFB84D;
+@define-color progress #FF6B35;

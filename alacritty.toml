@@ -2,35 +2,35 @@
 draw_bold_text_with_bright_colors = true
 
 [colors.primary]
-# The primary colors for the terminal window
-background = '#101428'
-foreground = '#f2f4f8'
+# Jack Sparrow Theme - Pirate ship colors (warm orange/gold)
+background = '#0D1117'
+foreground = '#F4E8D8'
 
 [colors.cursor]
 text = '#111111'
-cursor = '#1E90FF'
+cursor = '#FF6B35'
 
 [colors.normal]
-# Normal colors used by applications
-black = '#1B1D21'
-red = '#FF5555'
-green = '#1E90FF'
-blue = '#50FA7B'
-magenta = '#FF79C6'
-cyan = '#8BE9FD'
-white = '#BBBBBB'
-yellow = '#F1FA8C'
+# Normal colors - pirate theme palette
+black = '#1A1D23'
+red = '#E85D3A'
+green = '#4CAF50'
+blue = '#3A7CA5'
+magenta = '#C94A2E'
+cyan = '#5DADE2'
+white = '#D0C4B8'
+yellow = '#FFB84D'
 
 [colors.bright]
-# Bright colors used for emphasis
-black = '#555555'
-red = '#FF6E6E'
-green = '#63B3FF'
-yellow = '#FFFFA5'
-blue = '#69FF94'
-magenta = '#FF92DF'
-cyan = '#A4FFFF'
-white = '#FFFFFF'
+# Bright colors - fire and gold highlights
+black = '#3D4148'
+red = '#FF6B35'
+green = '#66BB6A'
+yellow = '#FFD180'
+blue = '#5DADE2'
+magenta = '#E85D3A'
+cyan = '#81D4FA'
+white = '#F4E8D8'
 
 [window]
 opacity = 0.92

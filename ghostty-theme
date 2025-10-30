@@ -1,23 +1,24 @@
+# Jack Sparrow Theme - Pirate ship colors (warm orange/gold)
 # background and foreground colors
-background = #101428
-foreground = #f2f4f8
+background = #0D1117
+foreground = #F4E8D8
 
 # standard colors
-palette = 0=#1b1d21
-palette = 1=#ff5555
-palette = 2=#1e90ff
-palette = 3=#f1fa8c
-palette = 4=#50fa7b
-palette = 5=#ff79c6
-palette = 6=#8be9fd
-palette = 7=#bbbbbb
+palette = 0=#1A1D23
+palette = 1=#E85D3A
+palette = 2=#4CAF50
+palette = 3=#FFB84D
+palette = 4=#3A7CA5
+palette = 5=#C94A2E
+palette = 6=#5DADE2
+palette = 7=#D0C4B8
 
 # bright colors 
-palette = 8=#555555
-palette = 9=#ff6e6e
-palette = 10=#63b3ff
-palette = 11=#ffffa5
-palette = 12=#69ff94
-palette = 13=#ff92df
-palette = 14=#a4ffff
-palette = 15=#ffffff
+palette = 8=#3D4148
+palette = 9=#FF6B35
+palette = 10=#66BB6A
+palette = 11=#FFD180
+palette = 12=#5DADE2
+palette = 13=#E85D3A
+palette = 14=#81D4FA
+palette = 15=#F4E8D8

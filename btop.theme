@@ -1,57 +1,58 @@
+# Jack Sparrow Theme - Pirate ship colors (warm orange/gold/fire)
 # Background
-theme[main_bg]="#101428"        # Base black
-theme[main_fg]="#FFFFFF"        # Bright white text
+theme[main_bg]="#0D1117"        # Dark stormy sky
+theme[main_fg]="#F4E8D8"        # Cream sail color
 
 # Titles and highlights
-theme[title]="#1E90FF"          # Blue titles (main identity)
-theme[hi_fg]="#8BE9FD"          # Cyan highlight
+theme[title]="#FF6B35"          # Orange lantern fire
+theme[hi_fg]="#FFB84D"          # Gold highlights
 
 # Selection
-theme[selected_bg]="#1A7ACC"    # Deep blue selection
-theme[selected_fg]="#FFFFFF"    # White text
+theme[selected_bg]="#C94A2E"    # Deep ship red
+theme[selected_fg]="#F4E8D8"    # Cream text
 
 # Inactive text
-theme[inactive_fg]="#AAAAAA"    # Dim white
+theme[inactive_fg]="#8A7B6C"    # Dim wood
 
 # Processes misc text
-theme[proc_misc]="#FF79C6"      # Pink/magenta accent
+theme[proc_misc]="#D47341"      # Copper accent
 
-# Boxes (rainbow around the dashboard, but blue stays main in CPU/Net)
-theme[cpu_box]="#1E90FF"        # Blue
-theme[mem_box]="#50FA7B"        # Green
-theme[net_box]="#FFB86C"        # Orange
-theme[proc_box]="#9370DB"       # Purple
-theme[div_line]="#63B3FF"       # Brighter blue divider
+# Boxes (warm fire/metal colors)
+theme[cpu_box]="#FF6B35"        # Orange fire
+theme[mem_box]="#FFB84D"        # Gold
+theme[net_box]="#D47341"        # Copper
+theme[proc_box]="#E85D3A"       # Fire red
+theme[div_line]="#FF8C52"       # Bright orange divider
 
 # Gradients per resource
-theme[temp_start]="#1A7ACC"     # Blue → Cyan
-theme[temp_mid]="#63B3FF"
-theme[temp_end]="#8BE9FD"
+theme[temp_start]="#C94A2E"     # Deep red → Orange
+theme[temp_mid]="#E85D3A"
+theme[temp_end]="#FF6B35"
 
-theme[cpu_start]="#1A7ACC"      # Blue gradient (dominant)
-theme[cpu_mid]="#1E90FF"
-theme[cpu_end]="#63B3FF"
+theme[cpu_start]="#C94A2E"      # Red → Orange gradient (fire theme)
+theme[cpu_mid]="#FF6B35"
+theme[cpu_end]="#FF8C52"
 
-theme[free_start]="#3CC968"     # Green → Cyan
-theme[free_mid]="#50FA7B"
-theme[free_end]="#8BE9FD"
+theme[free_start]="#4CAF50"     # Green (sea foam)
+theme[free_mid]="#66BB6A"
+theme[free_end]="#81C784"
 
-theme[cached_start]="#FFB86C"   # Orange → Yellow
-theme[cached_mid]="#FFD191"
-theme[cached_end]="#F1FA8C"
+theme[cached_start]="#D47341"   # Copper → Gold
+theme[cached_mid]="#E89E5E"
+theme[cached_end]="#FFB84D"
 
-theme[available_start]="#9370DB" # Purple → Cyan
-theme[available_mid]="#BA55D3"
-theme[available_end]="#8BE9FD"
+theme[available_start]="#8A7B6C" # Wood → Gold
+theme[available_mid]="#C4A578"
+theme[available_end]="#FFB84D"
 
-theme[used_start]="#FF5555"     # Red → Pink
-theme[used_mid]="#FF6E6E"
-theme[used_end]="#FF79C6"
+theme[used_start]="#E85D3A"     # Fire red → Orange
+theme[used_mid]="#FF6B35"
+theme[used_end]="#FF8C52"
 
-theme[download_start]="#1E90FF" # Blue (network stays blueish)
-theme[download_mid]="#63B3FF"
-theme[download_end]="#8BE9FD"
+theme[download_start]="#3A7CA5" # Dark ocean blue
+theme[download_mid]="#5DADE2"
+theme[download_end]="#81D4FA"
 
-theme[upload_start]="#FF79C6"   # Pink → Purple
-theme[upload_mid]="#9370DB"
-theme[upload_end]="#1E90FF"
+theme[upload_start]="#D47341"   # Copper → Orange
+theme[upload_mid]="#E89E5E"
+theme[upload_end]="#FF6B35"

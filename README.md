@@ -1,5 +1,27 @@
-# 🐉 Omarchy Drac Theme  
-> *“Where calm meets power — forged in shades of blue.”*
+# 🏴‍☠️ Jack Sparrow Theme  
+> *"Where adventure meets freedom — forged in fire and gold."*
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Made%20for-Hyprland-orange?style=for-the-badge&logo=archlinux" alt="Hyprland Badge">
+  <img src="https://img.shields.io/badge/Waybar-ready-FF6B35?style=for-the-badge&logo=linux" alt="Waybar Ready">
+  <img src="https://img.shields.io/badge/Neovim-custom-FFB84D?style=for-the-badge&logo=neovim" alt="Neovim Badge">
+  <img src="https://img.shields.io/badge/GTK-styled-E85D3A?style=for-the-badge&logo=gnome" alt="GTK Badge">
+  <img src="https://img.shields.io/badge/Theme-Pirate%20Fire-FF6B35?style=for-the-badge&logo=palette" alt="Jack Sparrow">
+</p>
+
+---
+
+### 🌊 About the Theme
+
+**Jack Sparrow** is the **Pirate Captain** theme — a warm, adventurous theme built around freedom, fire, and the spirit of the open seas.  
+It fuses **pirate aesthetics** with **modern design** to create a vibrant visual experience with warm orange, gold, and fire colors inspired by a legendary pirate ship sailing through stormy waters.
+The fonts — **Roboto** and **Roboto Mono** — give the Jack Sparrow theme a modern, bold tone that matches its adventurous yet powerful aesthetic.
+
+This repository contains the configurations and styles that bring the **Jack Sparrow** theme to life across multiple applications.
+
+---
 
 ---
 
@@ -45,13 +67,13 @@ This repository contains the configurations and styles that bring the **Drac** t
 
 ### 🧙‍♂️ Design Philosophy
 
-The **Drac Theme** embodies the *Blue Dragon* — calm yet powerful.  
-Every shade, shadow, and glow was chosen to represent:
-- Serenity in work.  
-- Depth in creation.  
-- Precision in focus.  
+The **Jack Sparrow Theme** embodies the *Pirate Captain* — adventurous yet calculated.  
+Every shade, flame, and golden glow was chosen to represent:
+- Adventure in exploration.  
+- Warmth in creation.  
+- Freedom in design.  
 
-It’s not just a theme — it’s a **presence** across your desktop.
+It's not just a theme — it's a **journey** across your desktop.
 
 ---
 
@@ -73,17 +95,27 @@ It’s not just a theme — it’s a **presence** across your desktop.
 ### 🧩 Custom Components
 
 #### 🧠 Neovim
-> I used the [EdenEast/nightfox.nvim](https://github.com/EdenEast/nightfox.nvim) theme, However, I changed the colors' value to my colorscheme.
+> I used the [EdenEast/nightfox.nvim](https://github.com/EdenEast/nightfox.nvim) theme, However, I changed the colors' value to my colorscheme (warm orange/gold/fire pirate theme).
 
 #### 🖼️ GTK Theme
 I use a group of packages for my theme:
-- 🖱️ **cursor** - Sweet Cursors
-- 📁 **Folder Icons** - Reversal Blue Dark
-- 💻 **GTK Theme** - Sweet Ambar Blue Dark v40
+- 🖱️ **cursor** - Orange/Fire themed cursors
+- 📁 **Folder Icons** - Warm-toned folder icons
+- 💻 **GTK Theme** - Orange/Gold themed GTK
 
 > Note: These are **not included** in this repo.  
-> The GTK setup here uses **Yaru-Blue**.  
-> Feel free to contact me if you’d like details or help setting them up.
+> Feel free to contact me if you'd like details or help setting them up.
+
+---
+
+### 🪄 Installation
+
+> Run this command in your terminal:
+
+```bash
+jack-sparrow-theme-install https://github.com/YourUsername/jack-sparrow-theme
+```
+---
 
 ---
 
@@ -115,10 +147,10 @@ If you remix or build upon this, please credit Omarchy and link back to this rep
 
 ---
 
-> “From calm waters, wisdom flows —
-> From blue light, creation grows.” 🌊
+> "From stormy seas, courage flows —  
+> From golden fire, adventure grows." �‍☠️⚓
 
 <p align="center">
-  <sub>Part of the <b>Omarchy Theme Series</b> 🜂</sub><br/>
-  <sub>Crafted with ⚙️, 🎨, and 🐉 by <a href="https://github.com/ShehabShaef">Shehab Shaef</a></sub>
+  <sub>Part of the <b>Pirate Theme Series</b> 🏴‍☠️</sub><br/>
+  <sub>Crafted with ⚙️, 🎨, and � by <a href="https://github.com/ShehabShaef">Shehab Shaef</a></sub>
 </p>

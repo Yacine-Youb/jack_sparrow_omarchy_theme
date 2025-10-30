@@ -11,17 +11,18 @@ return {
 			},
 			palettes = {
 				all = {
+					-- Jack Sparrow Theme - Pirate ship colors (warm orange/gold/fire)
 					bg0 = "None",
-					black = { dim = "#0F1012", base = "#1B1D21", bright = "#2C2E33" },
-					red = { dim = "#CC4444", base = "#FF5555", bright = "#FF6E6E" },
-					green = { dim = "#3CC968", base = "#50FA7B", bright = "#69FF94" },
-					yellow = { dim = "#D4DB77", base = "#F1FA8C", bright = "#FFFFA5" },
-					blue = { dim = "#1A7ACC", base = "#1E90FF", bright = "#63B3FF" },
-					magenta = { dim = "#6A5ACD", base = "#9370DB", bright = "#BA55D3" },
-					cyan = { dim = "#70C9E3", base = "#8BE9FD", bright = "#A4FFFF" },
-					white = { dim = "#AAAAAA", base = "#BBBBBB", bright = "#FFFFFF" },
-					orange = { dim = "#CC8244", base = "#FFB86C", bright = "#FFD191" },
-					pink = { dim = "#CC62A6", base = "#FF79C6", bright = "#FF92DF" },
+					black = { dim = "#0F1216", base = "#1A1D23", bright = "#3D4148" },
+					red = { dim = "#C94A2E", base = "#E85D3A", bright = "#FF6B35" },
+					green = { dim = "#3D9142", base = "#4CAF50", bright = "#66BB6A" },
+					yellow = { dim = "#D4A135", base = "#FFB84D", bright = "#FFD180" },
+					blue = { dim = "#2C5F7E", base = "#3A7CA5", bright = "#5DADE2" },
+					magenta = { dim = "#A83B24", base = "#C94A2E", bright = "#E85D3A" },
+					cyan = { dim = "#4A93B8", base = "#5DADE2", bright = "#81D4FA" },
+					white = { dim = "#A89886", base = "#D0C4B8", bright = "#F4E8D8" },
+					orange = { dim = "#D47341", base = "#FF6B35", bright = "#FF8C52" },
+					pink = { dim = "#B85B2F", base = "#D47341", bright = "#E89E5E" },
 				},
 			},
 		})
